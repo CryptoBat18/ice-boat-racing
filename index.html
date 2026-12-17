@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ice Boat Racing 3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ice Boat Racing 3D</h1>
+        <div class="stats">
+            <div id="current-time">Aika: 0.0 s</div>
+            <div id="best-time">Ennätys: --.- s</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="game-container">
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <!-- Aloitus- ja maali-ikkuna -->
+            <div id="start-modal" class="modal">
+                <div class="modal-content">
+                    <h2 id="modal-title">Ice Boat Racing 3D</h2>
+                    <p id="modal-desc">Aja pitkä ja mutkikas jäärata maaliin mahdollisimman nopeasti! Ota mutkat sulavasti, vältä seiniä tai lennä vaikka niiden yli spämmimällä hyppyä.</p>
+                    <p class="controls-hint">Tietokone: W (eteen), S (taakse), A/D (käänny), Space (hyppy / lentäminen)<br>Puhelin: Ruudun alareunan napit</p>
+                    <button type="button" id="start-btn">Aloita peli</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobiiliohjaimet -->
+        <div class="mobile-controls">
+            <div class="control-group">
+                <button type="button" id="btn-left" class="control-btn">◀</button>
+                <button type="button" id="btn-right" class="control-btn">▶</button>
+            </div>
+            <div class="control-group">
+                <button type="button" id="btn-jump" class="control-btn jump-btn">HYPPY</button>
+                <button type="button" id="btn-down" class="control-btn">▼</button>
+                <button type="button" id="btn-up" class="control-btn">▲</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
